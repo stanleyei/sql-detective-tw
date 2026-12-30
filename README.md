@@ -59,5 +59,3 @@ vendor/               sql.js 與 GSAP（自帶，CSP 只允許同源腳本）
 ## 部署
 
 推送到 `main` 後由 GitHub Actions 建置並部署到 GitHub Pages（`.github/workflows/pages.yml`）。
-
-example
